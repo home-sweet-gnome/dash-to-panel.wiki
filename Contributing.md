@@ -1,8 +1,8 @@
-# Available work
+## Available work
 
 Any items labelled `help wanted` or `good first issue` are up for grabs! If you'd like to work on something and are worried about duplicating effort, just post in the issue to let everyone know that you will be working on it.
 
-## High priority items
+### High priority items
 |Assigned|Unassigned|
 |:-----:|:-----:|
 |![](https://github.com/LinxGem33/Neon/blob/master/artwork/done.svg.png?raw=true)|![](https://github.com/LinxGem33/Neon/blob/master/artwork/planned.svg.png?raw=true)|
