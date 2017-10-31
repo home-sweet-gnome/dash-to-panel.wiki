@@ -1,1 +1,5 @@
-Welcome to the dash-to-panel wiki!
+## Table of Contents
+
+[[Installation|Installation]]
+
+[[Contributing|Contributing]]
