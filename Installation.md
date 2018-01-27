@@ -6,7 +6,7 @@ The easiest way to install Dash-to-Panel is from [GNOME Extensions](https://exte
 ## 
 ### Installation from Github
 
-The extension can be installed directly from source, either for the convenience of using git or to test the latest development version. Please be aware that if you install the extension from git, Gnome will no longer notify you of future updates available from extensions.gnome.org.
+The extension can be installed directly from source, either for the convenience of using git or to test the latest development version.
 
 Clone the desired branch with git
 <pre>git clone https://github.com/jderose9/dash-to-panel</pre>
