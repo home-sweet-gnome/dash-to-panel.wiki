@@ -9,7 +9,7 @@ The easiest way to install Dash-to-Panel is from [GNOME Extensions](https://exte
 The extension can be installed directly from source, either for the convenience of using git or to test the latest development version.
 
 Clone the desired branch with git
-<pre>git clone https://github.com/jderose9/dash-to-panel</pre>
+<pre>git clone https://github.com/home-sweet-gnome/dash-to-panel.git</pre>
 or download the branch from github. A simple Makefile is included. Then run
 <pre>
 make install
