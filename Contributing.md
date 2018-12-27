@@ -5,8 +5,8 @@ Any items labelled `help wanted` or `good first issue` are up for grabs! If you'
 ### High priority items
 |Assigned|Unassigned|
 |:-----:|:-----:|
-|![](https://github.com/jderose9/dash-to-panel/raw/master/media/done.png)|![](https://github.com/jderose9/dash-to-panel/raw/master/media/planned.png)|
+|![](https://github.com/home-sweet-gnome/dash-to-panel/raw/master/media/design/png/done.png)|![](https://github.com/home-sweet-gnome/dash-to-panel/raw/master/media/design/png/planned.png)|
 
 |Current high priority enhancements |Issue ref:|Assigned|Contributor|
 |:-----|:-----:|:-----:|:-----:|
-| Option to Move Panel to Left or Right |[#3](https://github.com/jderose9/dash-to-panel/issues/3)|![](https://github.com/jderose9/dash-to-panel/raw/master/media/planned.png)||
+| Option to Move Panel to Left or Right |[#3](https://github.com/home-sweet-gnome/dash-to-panel/issues/3)|![](https://github.com/home-sweet-gnome/dash-to-panel/raw/master/media/design/png/planned.png)||
