@@ -3,6 +3,8 @@
 The easiest way to install the latest official version of Dash-to-Panel is from [GNOME Extensions](https://extensions.gnome.org/extension/1160/dash-to-panel/).
 
 # Installation from Package Manager
+After installing from one of the distribution-specific package managers below, a Shell reload (Alt+F2 r Enter) or logout is required, and the extension has to be enabled with gnome-tweak-tool or with dconf.
+
 ## Ubuntu
 ```
 sudo apt-get install gnome-shell-extension-dash-to-panel
