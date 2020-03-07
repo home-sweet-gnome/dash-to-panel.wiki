@@ -2,6 +2,14 @@
 
 The easiest way to install the latest official version of Dash-to-Panel is from [GNOME Extensions](https://extensions.gnome.org/extension/1160/dash-to-panel/).
 
+# Installation from Package Manager
+## Ubuntu
+```
+sudo apt-get install gnome-shell-extension-dash-to-panel
+```
+## Arch
+Package available in [AUR](https://aur.archlinux.org/packages/gnome-shell-extension-dash-to-panel/)
+
 # Installation from Github
 
 The extension can be installed directly from source, either for the convenience of using git or to test the latest development version.
@@ -16,7 +24,7 @@ make install
 </pre>
 to install the extension in your home directory. A Shell reload (<code>Alt+F2 r Enter</code>) or logout is required, and the extension has to be enabled  with *gnome-tweak-tool* or with *dconf*.
 
-## Full install scripts for development version
+## Full installation scripts for development version
 ### Ubuntu 19.10+ (Xorg)
 
 ```
