@@ -1,5 +1,5 @@
 [[Installation|Installation]]
 
-[[Enable & Customize|Enable & Customize]]
+[[Enable and Customize|Enable and Customize]]
 
 [[Contributing|Contributing]]
