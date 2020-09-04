@@ -6,6 +6,7 @@ The easiest way to install the latest official version of Dash-to-Panel is from 
 After installing from one of the distribution-specific package managers below, a Shell reload (Alt+F2 r Enter) or logout is required, and the extension has to be enabled with gnome-tweak-tool or with dconf.
 
 ## Ubuntu
+_This method is not currently recommended as the Ubuntu 20.04 package is pinned to an old version which is not compatible with the newer version of GNOME in their repo_
 ```
 sudo apt-get install gnome-shell-extension-dash-to-panel
 ```
