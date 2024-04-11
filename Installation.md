@@ -2,16 +2,6 @@
 
 The easiest way to install the latest official version of Dash-to-Panel is from [GNOME Extensions](https://extensions.gnome.org/extension/1160/dash-to-panel/).
 
-# Installation from Package Manager
-After installing from one of the distribution-specific package managers below, a Shell reload (Alt+F2 r Enter) or logout is required, and the extension has to be enabled with gnome-tweak-tool or with dconf.
-
-## Ubuntu
-_This method is not currently recommended as the Ubuntu 20.04 package is pinned to an old version which is not compatible with the newer version of GNOME in their repo_
-```
-sudo apt-get install gnome-shell-extension-dash-to-panel
-```
-## Arch
-Package available in [AUR](https://aur.archlinux.org/packages/gnome-shell-extension-dash-to-panel/)
 
 # Installation from Github
 
@@ -19,16 +9,17 @@ The extension can be installed directly from source, either for the convenience 
 
 ## General instructions
 
-Clone the desired branch with git
+Install prerequisites: git, make and gettext. As an example, on Ubuntu you'd run `sudo apt install git make gettext`.
+
+Clone the desired branch with git using
 <pre>git clone https://github.com/home-sweet-gnome/dash-to-panel.git</pre>
-or download the branch from github. A simple Makefile is included. Then run
+or download the branch from github. Then, from the dash-to-panel directory, run
 <pre>
 make install
 </pre>
-to install the extension in your home directory. A Shell reload (<code>Alt+F2 r Enter</code>) or logout is required, and the extension has to be enabled  with *gnome-tweak-tool* or with *dconf*.
+to install the extension in your home directory. A Shell reload (<code>Alt+F2 r Enter</code>) or logout is required, and the extension has to be enabled using an extension manager, the `gnome-extensions` command, [GNOME Extensions' website](https://extensions.gnome.org/local/) or dconf.
 
-## Full installation scripts for development version
-### Ubuntu 19.10+ (Xorg)
+#### Reference of a full installation script on Ubuntu 19.10+ (Xorg)
 
 ```
 #!/bin/bash
